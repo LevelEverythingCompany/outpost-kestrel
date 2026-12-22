@@ -1,0 +1,18 @@
+# Words and phrases the crew must never say.
+# One per line. Any line that contains one is thrown out before you see it.
+# Add whatever bugs you while you play; it applies from the next scene, no restart needed.
+# Lines starting with # are notes and are ignored.
+
+warrant
+mission log
+logbook
+log book
+the record says
+on record
+paperwork
+ledger
+access code
+authorization
+clearance
+regulation
+jurisdiction

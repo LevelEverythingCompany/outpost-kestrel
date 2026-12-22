@@ -1,0 +1,29 @@
+# Outpost Kestrel: what never goes in the public repository.
+
+# The player's own files: saves, career, ratings, logs
+save*.json
+ratings.json
+*.log
+calibration report.md
+
+# Big downloads that come from their own sources (see "Building from source" in README.md)
+ai/llama/
+ai/models/
+voices/lib/
+voices/kokoro_lib/
+voices/kokoro/
+voices/models/*.onnx
+voices/models/*.onnx.json
+
+# Never shipped: voices that aren't cleared for release, and private material
+voices/backup - original Piper cast/
+backups/
+voice samples/
+trailer/
+TASKS.md
+
+# Built files
+release/
+__pycache__/
+*.pyc
+/lib/
